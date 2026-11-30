@@ -24,6 +24,9 @@
 .DS_Store
 *.pem
 
+# local scratch / secrets (jangan pernah di-commit)
+test_upstash.mjs
+
 # debug
 npm-debug.log*
 yarn-debug.log*
