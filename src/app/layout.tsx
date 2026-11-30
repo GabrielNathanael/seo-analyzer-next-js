@@ -16,7 +16,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://seo.gabrielnathanael.site"),
+  metadataBase: new URL("https://seo.gabrielnathanael.com"),
   title: {
     default: "SEO Analyzer - Check Your Website's Performance",
     template: "%s | SEO Analyzer",
@@ -35,7 +35,7 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     locale: "en_US",
-    url: "https://seo.gabrielnathanael.site",
+    url: "https://seo.gabrielnathanael.com",
     title: "SEO Analyzer - Free Website Performance Tool",
     description:
       "Get a comprehensive analysis of your website's SEO, accessibility, and performance. Improve your Google ranking today.",

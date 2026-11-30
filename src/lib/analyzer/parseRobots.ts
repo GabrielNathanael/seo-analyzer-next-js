@@ -10,7 +10,7 @@ export async function parseRobots(origin: URL): Promise<RobotsResult> {
   try {
     const res = await fetch(robotsUrl.toString(), {
       headers: {
-        "User-Agent": "SEOAnalyzerBot/1.0 (+https://seo.gabrielnathanael.site)",
+        "User-Agent": "SEOAnalyzerBot/1.0 (+https://seo.gabrielnathanael.com)",
         Accept: "text/plain",
       },
     });

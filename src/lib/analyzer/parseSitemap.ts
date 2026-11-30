@@ -10,7 +10,7 @@ export async function parseSitemap(sitemapUrl: string): Promise<SitemapResult> {
   try {
     const res = await fetch(sitemapUrl, {
       headers: {
-        "User-Agent": "SEOAnalyzerBot/1.0 (+https://seo.gabrielnathanael.site)",
+        "User-Agent": "SEOAnalyzerBot/1.0 (+https://seo.gabrielnathanael.com)",
         Accept: "application/xml,text/xml",
       },
     });

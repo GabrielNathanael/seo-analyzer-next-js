@@ -67,7 +67,7 @@ export async function fetchHtml(url: URL) {
       signal: controller.signal,
       headers: {
         "User-Agent":
-          "SEOAnalyzerBot/1.0 (+https://seo.gabrielnathanael.site/bot-info)",
+          "SEOAnalyzerBot/1.0 (+https://seo.gabrielnathanael.com/bot-info)",
         Accept: "text/html,application/xhtml+xml",
       },
     });

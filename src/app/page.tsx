@@ -212,7 +212,7 @@ export default function HomePage() {
   };
 
   const handleDemoClick = () => {
-    const demoUrl = "gabrielnathanael.site";
+    const demoUrl = "gabrielnathanael.com";
     setUrl(demoUrl);
     handleAnalyze(demoUrl);
   };
@@ -385,7 +385,7 @@ export default function HomePage() {
                 </p>
                 <Button onClick={handleDemoClick} variant="outline" size="lg">
                   <Globe className="w-4 h-4 mr-2" />
-                  Try Demo: gabrielnathanael.site
+                  Try Demo: gabrielnathanael.com
                 </Button>
               </motion.div>
 
@@ -620,7 +620,7 @@ export default function HomePage() {
                   </li>
                   <li>
                     <a
-                      href="https://gabrielnathanael.site/"
+                      href="https://gabrielnathanael.com/"
                       target="_blank"
                       rel="noopener noreferrer"
                       className="text-foreground/80 hover:text-foreground transition-colors inline-flex items-center gap-2"
@@ -639,7 +639,7 @@ export default function HomePage() {
                 <p>
                   © {new Date().getFullYear()} SEO Analyzer. Built by{" "}
                   <a
-                    href="https://gabrielnathanael.site/"
+                    href="https://gabrielnathanael.com/"
                     target="_blank"
                     rel="noopener noreferrer"
                     className="font-medium text-foreground hover:underline"

@@ -3,7 +3,7 @@
 A modern, fast, and lightweight **page-level SEO analysis tool** built with **Next.js 16**.
 Analyze any public URL, understand how search engines interpret it, and get **actionable, prioritized recommendations**.
 
-Live Demo: [https://seo.gabrielnathanael.site](https://seo.gabrielnathanael.site)
+Live Demo: [https://seo.gabrielnathanael.com](https://seo.gabrielnathanael.com)
 Repository: [https://github.com/GabrielNathanael/seo-analyzer-next-js](https://github.com/GabrielNathanael/seo-analyzer-next-js)
 
 ---
@@ -234,4 +234,4 @@ MIT License
 ---
 
 Built by **Gabriel Nathanael Purba**
-[https://gabrielnathanael.site](https://gabrielnathanael.site)
+[https://gabrielnathanael.com](https://gabrielnathanael.com)
